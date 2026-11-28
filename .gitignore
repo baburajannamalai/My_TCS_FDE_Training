@@ -57,5 +57,6 @@ coverage.xml
 ITAssistantChatbot/.chroma/
 04_claude_anthropic/.env
 04_claude_anthropic/.env1
+04_claude_anthropic/.env copy
 expense-claims/.env
 
