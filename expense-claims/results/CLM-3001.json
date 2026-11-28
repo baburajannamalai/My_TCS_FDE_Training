@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-3001",
+  "decision": "approve",
+  "approved_amount_usd": 198.0,
+  "policy_refs": [
+    "EX-205",
+    "EX-204",
+    "EX-201"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hello Daniel,\n\nThe review recommendation is to reimburse $198.00 USD. The meal is within the $75 per-person limit for 3 attendees. A finance reviewer will make the final decision; this is a recommendation only.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalation_reason": ""
+}

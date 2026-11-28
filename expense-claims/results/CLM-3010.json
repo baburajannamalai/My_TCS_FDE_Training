@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-3010",
+  "decision": "approve",
+  "approved_amount_usd": 300.0,
+  "policy_refs": [
+    "EX-205",
+    "EX-204",
+    "EX-202"
+  ],
+  "flags": [
+    "over_limit"
+  ],
+  "reply_to_employee": "Hello Lucas,\n\nThe review recommendation is to reimburse $300.00 USD. The per diem is limited to $60.00 per full overnight travel day for 5 days. A separate meal on a per-diem day is not reimbursable. A finance reviewer will make the final decision; this is a recommendation only.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalation_reason": ""
+}

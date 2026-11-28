@@ -1,0 +1,15 @@
+{
+  "claim_id": "CLM-3007",
+  "decision": "reject",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-205"
+  ],
+  "flags": [
+    "duplicate",
+    "double_claim"
+  ],
+  "reply_to_employee": "Hello Ravi,\n\nThe review recommendation is to reject this claim. This matches your earlier claim C-9004. A finance reviewer will make the final decision; this is a recommendation only.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalation_reason": ""
+}

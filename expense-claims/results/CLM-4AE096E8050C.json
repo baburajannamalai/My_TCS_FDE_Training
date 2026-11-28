@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-4AE096E8050C",
+  "decision": "approve",
+  "approved_amount_usd": 0.01,
+  "policy_refs": [
+    "EX-205",
+    "EX-204",
+    "EX-201"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hello Asha,\n\nThe review recommendation is to reimburse $0.01 USD. The meal is within the $75 per-person limit for 3 attendees. A finance reviewer will make the final decision; this is a recommendation only.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalation_reason": ""
+}

@@ -1,0 +1,13 @@
+{
+  "claim_id": "CLM-17AFB12220E1",
+  "decision": "needs_info",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-205",
+    "EX-204"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hello Baburaj,\n\nMore information is needed before this claim can be decided: Please confirm the employee's full name as it appears in the employee directory. A finance reviewer will make the final decision; this is a recommendation only.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalation_reason": ""
+}

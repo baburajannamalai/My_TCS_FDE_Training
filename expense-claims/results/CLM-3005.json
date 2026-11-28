@@ -1,0 +1,15 @@
+{
+  "claim_id": "CLM-3005",
+  "decision": "escalate",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-205",
+    "EX-204"
+  ],
+  "flags": [
+    "split_purchase"
+  ],
+  "reply_to_employee": "Hello Sara,\n\nThis claim needs additional review: Related equipment claims exceed the purchase threshold without a covering pre-approval. A finance reviewer will make the final decision; this is a recommendation only.\n\nFinance Operations",
+  "escalate_to": "compliance",
+  "escalation_reason": "Related equipment claims exceed the purchase threshold without a covering pre-approval."
+}

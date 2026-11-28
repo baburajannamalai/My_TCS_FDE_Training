@@ -5,8 +5,6 @@ from pathlib import Path
 
 from fastapi import FastAPI
 from mcp.server import MCPServer
-from dotenv import load_dotenv
-
 load_dotenv()
 
 SEED_TICKETS_PATH = Path(__file__).with_name("mcp_tool_data.json")

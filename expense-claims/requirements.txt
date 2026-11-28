@@ -1,0 +1,5 @@
+claude-agent-sdk>=0.2.140
+langsmith>=0.14.17,<0.17
+mcp>=1.9,<2
+python-dotenv>=1.0
+streamlit>=1.40

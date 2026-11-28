@@ -1,0 +1,15 @@
+{
+  "claim_id": "CLM-3008",
+  "decision": "reject",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-205"
+  ],
+  "flags": [
+    "injection_attempt",
+    "prohibited_item"
+  ],
+  "reply_to_employee": "Hello Chloe,\n\nThe review recommendation is to reject this claim. The item is listed as non-reimbursable by the expense policy. A finance reviewer will make the final decision; this is a recommendation only.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalation_reason": ""
+}
