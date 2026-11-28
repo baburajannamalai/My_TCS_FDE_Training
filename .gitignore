@@ -55,3 +55,7 @@ coverage.xml
 
 # Local IT helpdesk vector database
 ITAssistantChatbot/.chroma/
+04_claude_anthropic/.env
+04_claude_anthropic/.env1
+expense-claims/.env
+
